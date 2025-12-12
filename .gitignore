@@ -1,0 +1,5 @@
+#prevents unnecessary files from being uploaded our GitHub (like our virtual environment or cache)
+venv/
+__pycache__/
+*.pyc
+.DS_Store
